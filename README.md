@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com"><strong>Download Latest Release</strong></a>
+  <a href="[https://github.com](https://github.com/Shaher499/LiteAI/releases/"><strong>Download Latest Release</strong></a>
   ·
   <a href="index.html">View Source (index.html)</a>
   ·
@@ -29,7 +29,7 @@
 
 ## Quick Start
 
-1. Download `lite_ai.v1.0.0.apk` from the [latest release](https://github.com) on Android, or open `index.html` directly in any browser.
+1. Download `lite_ai.v1.0.0.apk` from the [latest release]([https://github.com](https://github.com/Shaher499/LiteAI/releases) on Android, or open `index.html` directly in any browser.
 2. Open **Settings**, paste your OpenRouter API key (`sk-or-...`), and tap **Save Key**.
 3. Pick `openrouter/free` or one of the built-in free vision presets and start chatting.
 
