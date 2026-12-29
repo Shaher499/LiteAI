@@ -1,3 +1,4 @@
+<p align="center"><img src="logo.png" width="112" alt="Lite AI"></p>
 Single-file ES5 AI chat and image assistant for low-RAM phones, older Android WebViews, and desktop browsers.
 ·
 
